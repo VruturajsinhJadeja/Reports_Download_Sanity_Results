@@ -1,0 +1,250 @@
+{
+  "dabur_demo": {
+    "default": {
+      "baseUrl": "https://demo.salescode.ai",
+      "headers": {
+        "accept": "application/json, text/plain, */*",
+        "content-type": "application/json",
+        "origin": "https://daburdemo.salescode.ai",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "same-site"
+      },
+      "pollIntervalMs": 3000,
+      "timeoutMs": 600000,
+      "auth": {
+        "username": "vruturajsinh.jadeja@salescode.ai",
+        "password": "@1234",
+        "lob": "daburdemo"
+      }
+    },
+    "UserMasterReport_Dabur": {
+      "attributes": {
+        "name": "UserMasterReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "ProductReport_Dabur": {
+      "attributes": {
+        "name": "ProductReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "OutletMasterReport_Dabur": {
+      "attributes": {
+        "name": "OutletMasterReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "EnrolledOutlets_Dabur": {
+      "attributes": {
+        "name": "EnrolledOutlets_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "DayReport_Dabur": {
+      "attributes": {
+        "name": "DayReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "UserTrackingReport_Dabur": {
+      "attributes": {
+        "name": "UserTrackingReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "ImpactReport_Dabur": {
+      "attributes": {
+        "name": "ImpactReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "OrderReport_Dabur": {
+      "attributes": {
+        "name": "OrderReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "DeviceInfoReport_Dabur": {
+      "attributes": {
+        "name": "DeviceInfoReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "NotificationReport_Dabur": {
+      "attributes": {
+        "name": "NotificationReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "OrderFulfillmentValue_Dabur": {
+      "attributes": {
+        "name": "OrderFulfillmentValue_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "RawOrderValueReport_Dabur": {
+      "attributes": {
+        "name": "RawOrderValueReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "UserFeedbackReport_Dabur": {
+      "attributes": {
+        "name": "UserFeedbackReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "SalesReport_Dabur": {
+      "attributes": {
+        "name": "SalesReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    },
+    "OrderCompliance_Report": {
+      "attributes": {
+        "name": "OrderComplianceReport",
+        "format": "xlsx"
+      },
+      "lob": "daburdemo"
+    }
+  },
+  "dabur_uat": {
+    "default": {
+      "baseUrl": "https://uat.salescode.ai",
+      "headers": {
+        "accept": "application/json, text/plain, */*",
+        "content-type": "application/json",
+        "origin": "https://daburuat.salescode.ai",
+        "sec-fetch-mode": "cors",
+        "sec-fetch-site": "same-site"
+      },
+      "pollIntervalMs": 3000,
+      "timeoutMs": 600000,
+      "auth": {
+        "username": "vruturajsinh.jadeja@salescode.ai",
+        "password": "@1234",
+        "lob": "daburuat"
+      }
+    },
+    "UserMasterReport_Dabur": {
+      "attributes": {
+        "name": "UserMasterReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "ProductReport_Dabur": {
+      "attributes": {
+        "name": "ProductReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "OutletMasterReport_Dabur": {
+      "attributes": {
+        "name": "OutletMasterReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "EnrolledOutlets_Dabur": {
+      "attributes": {
+        "name": "EnrolledOutlets_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "DayReport_Dabur": {
+      "attributes": {
+        "name": "DayReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "UserTrackingReport_Dabur": {
+      "attributes": {
+        "name": "UserTrackingReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "ImpactReport_Dabur": {
+      "attributes": {
+        "name": "ImpactReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "OrderReport_Dabur": {
+      "attributes": {
+        "name": "OrderReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "DeviceInfoReport_Dabur": {
+      "attributes": {
+        "name": "DeviceInfoReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "NotificationReport_Dabur": {
+      "attributes": {
+        "name": "NotificationReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "OrderFulfillmentValue_Dabur": {
+      "attributes": {
+        "name": "OrderFulfillmentValue_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "RawOrderValueReport_Dabur": {
+      "attributes": {
+        "name": "RawOrderValueReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "UserFeedbackReport_Dabur": {
+      "attributes": {
+        "name": "UserFeedbackReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "SalesReport_Dabur": {
+      "attributes": {
+        "name": "SalesReport_Dabur",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    },
+    "OrderCompliance_Report": {
+      "attributes": {
+        "name": "OrderComplianceReport",
+        "format": "xlsx"
+      },
+      "lob": "daburuat"
+    }
+  }
+}

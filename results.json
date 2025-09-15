@@ -1,0 +1,77 @@
+[
+  {
+    "report": "UserMasterReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "ProductReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "OutletMasterReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "EnrolledOutlets_Dabur",
+    "status": "failed",
+    "details": "Report failed."
+  },
+  {
+    "report": "DayReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "UserTrackingReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "ImpactReport_Dabur",
+    "status": "skipped",
+    "details": "500 Server Error:  for url: https://uat.salescode.ai/tasks/types/report/execute?source=portal"
+  },
+  {
+    "report": "OrderReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "DeviceInfoReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "NotificationReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "OrderFulfillmentValue_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "RawOrderValueReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "UserFeedbackReport_Dabur",
+    "status": "failed",
+    "details": "Report failed."
+  },
+  {
+    "report": "SalesReport_Dabur",
+    "status": "success",
+    "details": "Downloaded successfully."
+  },
+  {
+    "report": "OrderComplianceReport",
+    "status": "failed",
+    "details": "Report failed."
+  }
+]
